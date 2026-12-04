@@ -1,0 +1,529 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hauralias//pubblicazioni//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hauralias pubblicazioni
+X-WR-TIMEZONE:Europe/Rome
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:STANDARD
+DTSTART:19701025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:orig-2026-05-05-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261205T073000
+DTEND;TZID=Europe/Rome:20261205T074000
+SUMMARY:Post — Scegli le tue battaglie con cura.
+DESCRIPTION:Rispondere a ogni provocazione è un segno di debolezza. Rispar
+ 
+ mia il tuo fiato per ciò che conta. #CrescitaPersonale #Disciplina #Ha
+ rdT
+ ruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-06-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261206T073000
+DTEND;TZID=Europe/Rome:20261206T074000
+SUMMARY:Post — Il tuo valore non dipende dai like.
+DESCRIPTION:La tua unica competizione è l'uomo che eri ieri. Il resto è s
+ 
+ olo rumore di fondo. #CrescitaPersonale #Disciplina #HardTruths #Haural
+ ias
+  #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-2-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261206T180000
+DTEND;TZID=Europe/Rome:20261206T181500
+SUMMARY:Reel — Non puoi controllare quello che ti succede
+DESCRIPTION:Il mondo fuori è fuori dal tuo controllo. Il meteo\, le opinio
+ 
+ ni degli altri\, gli imprevisti\, i fallimenti improvvisi. Cercare di d
+ oma
+ rli è una battaglia persa in partenza che ti lascerà solo esausto.
+ \nLa t
+ ua vera forza non sta nel cambiare ciò che accade\, ma nel decid
+ ere chi e
+ ssere mentre accade.\nLa libertà non è l'assenza di problemi
+ \, ma la pad
+ ronanza della propria risposta. Tra l'evento e la tua reazi
+ one esiste uno 
+ spazio: in quello spazio risiede il tuo potere\, la tua 
+ crescita e la tua 
+ dignità.\nSmetti di fare la vittima delle circostanz
+ e. Prendi il comando 
+ dell'unica cosa che ti appartiene davvero: la tua 
+ mente. ⚔️\nCosa ne p
+ ensi?\nLascia un "A" nei commenti se oggi scegl
+ ierai di dominare la tua re
+ azione. #Hauralias #Stoicismo #Disciplina #C
+ rescitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-07-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261207T073000
+DTEND;TZID=Europe/Rome:20261207T074000
+SUMMARY:Post — Il fallimento è solo un feedback.
+DESCRIPTION:Se cerchi la conferma fuori\, sarai sempre schiavo degli altri.
+ 
+  Costruisci il tuo valore nel silenzio. #CrescitaPersonale #Disciplina 
+ #Ha
+ rdTruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-08-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261208T073000
+DTEND;TZID=Europe/Rome:20261208T074000
+SUMMARY:Post — Smetti di cercare scuse.
+DESCRIPTION:La saggezza sa quando parlare\; l'intelligenza sa quando tacere
+ 
+ . Lascia che siano i risultati a urlare. #CrescitaPersonale #Disciplina
+  #H
+ ardTruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-09-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261209T073000
+DTEND;TZID=Europe/Rome:20261209T074000
+SUMMARY:Post — Non puoi cambiare il passato.
+DESCRIPTION:Non aver paura di cadere. Abbi paura di non imparare nulla dall
+ 
+ a caduta. Analizza e riparti. #CrescitaPersonale #Disciplina #HardTruth
+ s #
+ Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-10-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261210T073000
+DTEND;TZID=Europe/Rome:20261210T074000
+SUMMARY:Post — La felicità dipende dalla qualità dei tuoi pensieri.
+DESCRIPTION:Se insegui il successo degli altri\, sarai un fallito felice a 
+ 
+ metà. Trova la tua strada. #CrescitaPersonale #Disciplina #HardTruths 
+ #Ha
+ uralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-11-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261211T073000
+DTEND;TZID=Europe/Rome:20261211T074000
+SUMMARY:Post — Quello che fai ogni giorno conta più di quello che fai og
+ 
+ ni tanto.
+DESCRIPTION:La distanza tra chi sei e chi vuoi essere si chiama "azione". S
+ 
+ metti di mentire a te stesso. #CrescitaPersonale #Disciplina #HardTruth
+ s #
+ Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-12-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261212T073000
+DTEND;TZID=Europe/Rome:20261212T074000
+SUMMARY:Post — Circondati di persone che ti elevano.
+DESCRIPTION:Dire di no è un atto di libertà. Non sacrificare i tuoi obiet
+ 
+ tivi per compiacere gli altri. #CrescitaPersonale #Disciplina #HardTrut
+ hs 
+ #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-13-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261213T073000
+DTEND;TZID=Europe/Rome:20261213T074000
+SUMMARY:Post — La paura è un segnale\, non un divieto.
+DESCRIPTION:Il passato è un peso o una lezione. Scegli tu cosa portarti di
+ 
+ etro oggi. #CrescitaPersonale #Disciplina #HardTruths #Hauralias #Menta
+ lit
+ àVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-3-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261213T180000
+DTEND;TZID=Europe/Rome:20261213T181500
+SUMMARY:Reel — Se cerchi l'approvazione di tutti
+DESCRIPTION:Chi vuole compiacere chiunque finisce per non essere nessuno. L
+ 
+ a solitudine dell'integrità è meglio del rumore dei falsi applausi. #
+ Hau
+ ralias #Stoicismo #Disciplina #CrescitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-14-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261214T073000
+DTEND;TZID=Europe/Rome:20261214T074000
+SUMMARY:Post — Impara a stare bene da solo.
+DESCRIPTION:Smetti di analizzare i tuoi errori passati. Usa quell'energia p
+ 
+ er costruire il tuo nuovo io\, oggi. #CrescitaPersonale #Disciplina #Ha
+ rdT
+ ruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-15-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261215T073000
+DTEND;TZID=Europe/Rome:20261215T074000
+SUMMARY:Post — Non è perché le cose sono difficili che non osiamo.
+DESCRIPTION:Non è ciò che ti accade\, ma come lo racconti a te stesso. Pu
+ 
+ lisci la tua mente. #CrescitaPersonale #Disciplina #HardTruths #Haurali
+ as 
+ #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-16-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261216T073000
+DTEND;TZID=Europe/Rome:20261216T074000
+SUMMARY:Post — La tua energia è limitata.
+DESCRIPTION:Se non hai un piano\, sei parte del piano di qualcun altro. Pre
+ 
+ ndi il comando. #CrescitaPersonale #Disciplina #HardTruths #Hauralias #
+ Men
+ talitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-17-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261217T073000
+DTEND;TZID=Europe/Rome:20261217T074000
+SUMMARY:Post — La vera ricchezza è il tempo libero.
+DESCRIPTION:L'eccellenza non è un atto\, è un'abitudine. Cosa hai fatto o
+ 
+ ggi per migliorare? #CrescitaPersonale #Disciplina #HardTruths #Haurali
+ as 
+ #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-18-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261218T073000
+DTEND;TZID=Europe/Rome:20261218T074000
+SUMMARY:Post — Sii il padrone delle tue reazioni.
+DESCRIPTION:Meglio fatto che perfetto. Muoviti ora\, aggiusta il tiro duran
+ 
+ te il cammino. #CrescitaPersonale #Disciplina #HardTruths #Hauralias #M
+ ent
+ alitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-19-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261219T073000
+DTEND;TZID=Europe/Rome:20261219T074000
+SUMMARY:Post — Il corpo è il veicolo della tua mente.
+DESCRIPTION:Sei la media delle cinque persone che frequenti. Se sei il migl
+ 
+ iore nella stanza\, sei nella stanza sbagliata. #CrescitaPersonale #Dis
+ cip
+ lina #HardTruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-20-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261220T073000
+DTEND;TZID=Europe/Rome:20261220T074000
+SUMMARY:Post — Non paragonare il tuo inizio al traguardo di un altro.
+DESCRIPTION:La gratitudine ti dà pace\, l'ambizione ti dà il futuro. Trov
+ 
+ a l'equilibrio tra i due. #CrescitaPersonale #Disciplina #HardTruths #H
+ aur
+ alias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-4-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261220T180000
+DTEND;TZID=Europe/Rome:20261220T181500
+SUMMARY:Reel — Smetti di aspettare il momento perfetto
+DESCRIPTION:L'attesa è la forma più educata di fallimento. Il momento per
+ 
+ fetto è un'illusione della tua paura. Inizia ora. #Hauralias #Stoicism
+ o #
+ Disciplina #CrescitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-21-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261221T073000
+DTEND;TZID=Europe/Rome:20261221T074000
+SUMMARY:Post — Il silenzio è spesso la risposta più potente.
+DESCRIPTION:La crescita avviene fuori dalla zona di comfort. Usa la paura c
+ 
+ ome una bussola verso il successo. #CrescitaPersonale #Disciplina #Hard
+ Tru
+ ths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-22-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261222T073000
+DTEND;TZID=Europe/Rome:20261222T074000
+SUMMARY:Post — Definisci il tuo concetto di successo.
+DESCRIPTION:Il mondo può essere in fiamme\, ma la tua mente deve rimanere 
+ 
+ un lago calmo. Respira e decidi. #CrescitaPersonale #Disciplina #HardTr
+ uth
+ s #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-23-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261223T073000
+DTEND;TZID=Europe/Rome:20261223T074000
+SUMMARY:Post — Ogni "no" detto agli altri è un "sì" detto a te stesso.
+DESCRIPTION:La solitudine è il banco di prova del tuo carattere. Se non so
+ 
+ pporti te stesso\, perché dovrebbero farlo gli altri? #CrescitaPersona
+ le 
+ #Disciplina #HardTruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-24-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261224T073000
+DTEND;TZID=Europe/Rome:20261224T074000
+SUMMARY:Post — Il segreto del cambiamento è costruire il nuovo.
+DESCRIPTION:Non aspettare lo stipendio giusto o il lunedì perfetto. Il mom
+ 
+ ento giusto è questo. #CrescitaPersonale #Disciplina #HardTruths #Haur
+ ali
+ as #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-25-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261225T073000
+DTEND;TZID=Europe/Rome:20261225T074000
+SUMMARY:Post — Se non pianifichi la tua giornata\, qualcun altro lo farà
+ 
+ .
+DESCRIPTION:La difficoltà è un'illusione della tua pigrizia. Inizia\, e v
+ 
+ edrai che la strada si spiana. #CrescitaPersonale #Disciplina #HardTrut
+ hs 
+ #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-26-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261226T073000
+DTEND;TZID=Europe/Rome:20261226T074000
+SUMMARY:Post — La perfezione è un'illusione che blocca il progresso.
+DESCRIPTION:Se continui a dirti che non ce la fai\, avrai ragione. Cambia i
+ 
+ l tuo dialogo interno. #CrescitaPersonale #Disciplina #HardTruths #Haur
+ ali
+ as #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-27-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261227T073000
+DTEND;TZID=Europe/Rome:20261227T074000
+SUMMARY:Post — Sii grato per quello che hai già ottenuto.
+DESCRIPTION:Non sprecare tempo a convincere chi ha già deciso di non capir
+ 
+ e. Proteggi il tuo focus. #CrescitaPersonale #Disciplina #HardTruths #H
+ aur
+ alias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-5-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261227T180000
+DTEND;TZID=Europe/Rome:20261227T181500
+SUMMARY:Reel — Il dolore della disciplina pesa grammi
+DESCRIPTION:Entrambi fanno male\, ma solo uno costruisce qualcosa. Scegli o
+ 
+ ggi per quale dolore vuoi soffrire. #Hauralias #Stoicismo #Disciplina #
+ Cre
+ scitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-28-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261228T073000
+DTEND;TZID=Europe/Rome:20261228T074000
+SUMMARY:Post — Il caos esterno non deve diventare caos interno.
+DESCRIPTION:La gratificazione istantanea è per i bambini. Gli adulti costr
+ 
+ uiscono con pazienza e costanza. #CrescitaPersonale #Disciplina #HardTr
+ uth
+ s #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-29-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261229T073000
+DTEND;TZID=Europe/Rome:20261229T074000
+SUMMARY:Post — Inizia dove sei e usa quello che hai.
+DESCRIPTION:Gli oggetti si ricomprano\, i minuti no. Smetti di scambiare la
+ 
+  tua vita per cose di cui non hai bisogno. #CrescitaPersonale #Discipli
+ na 
+ #HardTruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-30-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261230T073000
+DTEND;TZID=Europe/Rome:20261230T074000
+SUMMARY:Post — La tua mente crede a tutto quello che le dici.
+DESCRIPTION:Rimanere fedeli a un errore solo per orgoglio è follia. Evolve
+ 
+ rsi è un segno di forza. #CrescitaPersonale #Disciplina #HardTruths #H
+ aur
+ alias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-05-31-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20261231T073000
+DTEND;TZID=Europe/Rome:20261231T074000
+SUMMARY:Post — Le grandi cose richiedono tempo e sacrificio.
+DESCRIPTION:Chi ti fa arrabbiare ti controlla. Non consegnare il telecomand
+ 
+ o delle tue emozioni a nessuno. #CrescitaPersonale #Disciplina #HardTru
+ ths
+  #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-06-01-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20270101T073000
+DTEND;TZID=Europe/Rome:20270101T074000
+SUMMARY:Post — Non aver paura di cambiare opinione.
+DESCRIPTION:I mercati crollano\, i governi cambiano. Quello che sai e chi s
+ 
+ ei non può togliertelo nessuno. #CrescitaPersonale #Disciplina #HardTr
+ uth
+ s #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-06-02-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20270102T073000
+DTEND;TZID=Europe/Rome:20270102T074000
+SUMMARY:Post — Il miglior investimento che puoi fare è su te stesso.
+DESCRIPTION:Una mente forte non può risiedere in un corpo debole. Muoviti\
+ 
+ , nutri il tuo tempio\, rispetta te stesso. #CrescitaPersonale #Discipl
+ ina
+  #HardTruths #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orig-2026-06-03-post@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20270103T073000
+DTEND;TZID=Europe/Rome:20270103T074000
+SUMMARY:Post — La vita è per il 90% come reagisci agli eventi.
+DESCRIPTION:Puntare il dito ti dà una scusa\, ma non ti dà una soluzione.
+ 
+  Riprenditi la responsabilità. #CrescitaPersonale #Disciplina #HardTru
+ ths
+  #Hauralias #MentalitàVincente
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-6-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20270103T180000
+DTEND;TZID=Europe/Rome:20270103T181500
+SUMMARY:Reel — Dire "no" a ciò che non conta
+DESCRIPTION:Il tuo tempo è limitato. Ogni volta che dici sì a qualcosa di
+ 
+  inutile\, stai uccidendo un tuo obiettivo. Sii spietato. #Hauralias #S
+ toi
+ cismo #Disciplina #CrescitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-14-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20270110T180000
+DTEND;TZID=Europe/Rome:20270110T181500
+SUMMARY:Reel — Proteggi il tuo tempo come se fosse la tua risorsa più pr
+ 
+ eziosa
+DESCRIPTION:Il tempo è l'unica cosa che non puoi ricomprare. Trattalo come
+ 
+  oro\, non lasciarlo rubare da chi non lo merita. #Hauralias #Stoicismo
+  #D
+ isciplina #CrescitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheet-18-reel@hauralias
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Rome:20270117T180000
+DTEND;TZID=Europe/Rome:20270117T181500
+SUMMARY:Reel — Fai le cose difficili oggi
+DESCRIPTION:Scegli la strada in salita adesso. Il tuo io futuro ti ringrazi
+ 
+ erà per non aver scelto la via più facile. #Hauralias #Stoicismo #Dis
+ cip
+ lina #CrescitaPersonale #Mindset
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
