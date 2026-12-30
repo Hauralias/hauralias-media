@@ -464,16 +464,17 @@ DESCRIPTION:Rimanere fedeli a un errore solo per orgoglio è follia. Evolve
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:orig-2026-05-31-post@hauralias
+UID:e356573b93-reel@hauralias
 DTSTAMP:20270123T000000Z
-DTSTART;TZID=Europe/Rome:20261231T073000
-DTEND;TZID=Europe/Rome:20261231T074000
-SUMMARY:Post — Le grandi cose richiedono tempo e sacrificio.
-DESCRIPTION:Chi ti fa arrabbiare ti controlla. Non consegnare il telecomand
+DTSTART;TZID=Europe/Rome:20261231T180000
+DTEND;TZID=Europe/Rome:20261231T181500
+SUMMARY:Reel — L'indolenza consuma le tue giornate
+DESCRIPTION:Chi cede alla pigrizia rinuncia prima ancora di combattere. Alz
  
- o delle tue emozioni a nessuno. #CrescitaPersonale #Disciplina #HardTru
- ths
-  #Hauralias #MentalitàVincente
+ a l'asticella delle tue pretese quotidiane e agisci senza attendere con
+ diz
+ ioni favorevoli. #Hauralias #Stoicismo #Disciplina #HardTruths #Mind
+ set
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -490,16 +491,18 @@ DESCRIPTION:I mercati crollano\, i governi cambiano. Quello che sai e chi s
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:orig-2026-06-02-post@hauralias
+UID:f4ce5d9967-reel@hauralias
 DTSTAMP:20270123T000000Z
-DTSTART;TZID=Europe/Rome:20270102T073000
-DTEND;TZID=Europe/Rome:20270102T074000
-SUMMARY:Post — Il miglior investimento che puoi fare è su te stesso.
-DESCRIPTION:Una mente forte non può risiedere in un corpo debole. Muoviti\
+DTSTART;TZID=Europe/Rome:20270102T180000
+DTEND;TZID=Europe/Rome:20270102T181500
+SUMMARY:Reel — Il rigore di oggi costruisce il domani
+DESCRIPTION:Le grandi conquiste non nascono da gesti eclatanti ma dalla fed
  
- , nutri il tuo tempio\, rispetta te stesso. #CrescitaPersonale #Discipl
- ina
-  #HardTruths #Hauralias #MentalitàVincente
+ eltà ai propri principi. Ogni sforzo silenzioso consolida il tuo carat
+ ter
+ e di fronte alle avversità. #Hauralias #Stoicismo #CrescitaPersonal
+ e #Min
+ dset #MentalitaVincente
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
